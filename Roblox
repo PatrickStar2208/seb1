@@ -1,4 +1,4 @@
 PServer:
-https://www.roblox.com/vi/games/1537690962/Bee-Swarm-Simulator?privateServerLinkCode=68948826155310972649897195487072
+https://www.roblox.com/games/1537690962/Bee-Swarm-Simulator?privateServerLinkCode=99182784834852801477170691075300
 Script:
 loadstring(game:HttpGet("https://macroware.cc/loader.lua"))()
