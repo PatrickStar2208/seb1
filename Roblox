@@ -3,3 +3,4 @@ https://www.roblox.com/games/1537690962/?privateServerLinkCode=68948826155310972
 Script:
 loadstring(game:HttpGet("https://macroware.cc/loader.lua"))()
 loadstring(game:HttpGet("https://raw.githubusercontent.com/bloxfruitsnokey/Banana/refs/heads/main/Banana/v5.luau"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/realkidhub/realkid/refs/heads/main/main.lua"))()
