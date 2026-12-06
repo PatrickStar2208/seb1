@@ -11,3 +11,5 @@ getgenv().Key = "949b663c6bf4bba8ea288b28"
 getgenv().__BANANA_SCRIPT_ROUTE = "bf_main"
 return loadstring(game:HttpGet("https://banana-hub.xyz/loader/banana.lua"))()
 
+Webhook:
+Khoa bf : https://ptb.discord.com/api/webhooks/1579195591173480568/gP46_R9ZxEBQeF19Pbop2WJEygX33Lza63o0Y-In9uKvA4DhKIx7yC6ffIGpDRxTaaHs
