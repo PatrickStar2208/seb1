@@ -6,6 +6,10 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/bloxfruitsnokey/Banan
 loadstring(game:HttpGet("https://raw.githubusercontent.com/realkidhub/realkid/refs/heads/main/main.lua"))()
 loadstring(game:HttpGet("https://raw.githubusercontent.com/flazhy/QuantumOnyx/refs/heads/main/QuantumOnyx.lua"))()
 
+getgenv().Key = "6a1a2a02b7f022176ccf0ff7"
+getgenv().__BANANA_SCRIPT_ROUTE = "kaitun_levi"
+return loadstring(game:HttpGet("https://banana-hub.xyz/loader/banana.lua"))()
+
 repeat wait() until game:IsLoaded() and game.Players.LocalPlayer 
 getgenv().Key = "6a1a2a02b7f022176ccf0ff7" 
 getgenv().__BANANA_SCRIPT_ROUTE = "bf_main"
